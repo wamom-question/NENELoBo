@@ -1,7 +1,7 @@
 # Python 3.15は使えない: easyocr依存のscikit-image 0.26.0にcp315ホイールが無く
 # （cp314まで）、sdistビルドに落ちてCIが失敗する（2026-12-17確認）。
 # scikit-imageがcp315対応したら3.15へ上げる。他サービスは3.15のまま。
-FROM python:3.14-slim
+FROM python:3.15-slim
 
 # 1. OSパッケージのインストール (tesseract-ocrと依存ライブラリ)
 # tesseract-ocr 本体と、実行に必要な依存ライブラリをインストールします。
